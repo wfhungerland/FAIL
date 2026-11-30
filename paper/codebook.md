@@ -19,3 +19,18 @@ Every coded value needs: the provision (article/section), a verbatim quote in th
 - Code from the statute, not from summaries. Secondary sources may guide the search but give status `secondary` only.
 - Quote in the original language; add an English gloss.
 - Note transitional rules (e.g. Art. 103k EGInsO in Germany) in `note`.
+
+## Entscheidungen zur Kodierung (30.11.2026, mit dem Autor abgestimmt)
+
+1. **Stichtag:** das Datum, ab dem neue Verfahren unter das neue Recht fallen (Anwendung auf neue Fälle); fehlt eine Übergangsregel, das Inkrafttreten. Veröffentlichung und Inkrafttreten stehen zusätzlich in `key_acts.csv`.
+2. **Frist:** zwei Variablen. `disc_years_rule` ist die Regelfrist für den gewöhnlichen Weg; `disc_years_max` die längste Dauer, wenn die Befreiung an einen Zahlungsplan gebunden ist. Die Auswertung nutzt die Regelfrist, die Höchstdauer dient der Robustheit.
+3. **Verbote:** zwei Variablen. `disq_director` (Verbot, Geschäftsführer oder Organmitglied zu sein) und `disq_trade` (Verbot, ein Gewerbe auszuüben), je 1, wenn die Insolvenz allein ohne Verurteilung oder gerichtliche Feststellung von Fehlverhalten genügt. Länge in `disq_director_years` und `disq_trade_years`; „solange das Verfahren läuft“ als eigener Wert.
+4. **Ohne feste Frist:** gibt das Gesetz keine Jahreszahl vor (Befreiung erst mit Abschluss des Verfahrens), wird `nofix` kodiert. Für Rangvergleiche gilt die Skala 0 bis 3 Jahre, 4 bis 5 Jahre, 6 Jahre und mehr, `nofix` als höchste Stufe.
+5. **Automatisch:** `disc_auto` = 1, wenn der Schuldner am Ende keinen neuen Antrag stellen muss; eine förmliche Gerichtsentscheidung ändert daran nichts.
+6. **Sofortige Befreiung:** tritt die Befreiung mit Eröffnung oder Abschluss des Verfahrens ohne Wartezeit ein, gilt `disc_years_rule` = 0.
+7. **Register:** nennt das Gesetz keine Löschfrist, wird `register_months` = `nolimit` kodiert, nicht `unknown`.
+8. **Unternehmer zuerst:** gibt es einen eigenen Weg für Unternehmer, zählt dieser; die allgemeine Regel steht in `note`.
+
+## Umkodierung offen
+
+Die Werte aus dem ersten Durchgang (`data/legal_index.csv`) werden nach diesen Regeln umkodiert, sobald die Ergebnisse der Deep Research für die übrigen 13 Länder vorliegen. Betroffen sind vor allem: ES, AT, SK (Höchstdauer des Plans), AT und SK (Gewerbeverbot statt Geschäftsführerverbot), SE und FI (Organverbot nur während des Konkurses), DK (Unternehmerweg), IT (alte Rechtslage `nofix`), DK, EE, LV (`register_months` = `nolimit`), LV und FI (Stichtag nach Anwendung).
