@@ -71,3 +71,9 @@ Stand 22.11.2026, nach der Überarbeitung auf Grundlage der Gutachten. Ausgangsp
 3. Satz zur US-Lastigkeit der Belege ergänzt; „so little of its own“ ist eine Einschätzung aus der Suche, kein belegter Befund.
 4. Estland-Satz an das Ende von „The money is there“ verschoben.
 5. Neuer Titel „Let Europe fail better: A Single Market for second attempts“.
+
+## Vierte Runde nach /kkk (30.11.2026)
+
+1. Reform 2: Bezugswort für „them“ geklärt, Nahata-Wiederholung gekürzt, „the gap“ durch „the low allocation“ ersetzt.
+2. Standfirst: „a few narrow reforms“ statt „a narrow reform“.
+3. Estland: „whose Skype alumni“, weil Atomico (S. 180) die Gründungen weltweit zählt.
