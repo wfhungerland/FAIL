@@ -19,7 +19,7 @@ Stand 22.11.2026, nach der Überarbeitung auf Grundlage der Gutachten. Ausgangsp
 | In 23 Ländern: weniger Neustarts bei starkem Stigma, spätere Rückkehr bei langer Insolvenzdauer | am Original (angenommenes Manuskript) | Simmons, Wiklund und Levie (2014), Manuskript S. 5, 20–22 |
 | Restschuldbefreiung binnen höchstens drei Jahren | am Original | Richtlinie (EU) 2019/1023, Art. 21 Abs. 1; Umsetzung bis 17.07.2021, ein Jahr Verlängerung möglich (Art. 34) |
 | EuGH-Urteil 2023 zur Speicherdauer von Restschuldbefreiungsdaten | am Original (EUR-Lex) | EuGH, 07.12.2023, verb. Rs. C-26/22 und C-64/22, UF und AB gegen Land Hessen, Tenor Nr. 2 |
-| Skype-Umfeld: Wise und Starship gegründet, Pipedrive und Bolt früh finanziert | nur Suchtreffer | Wise: Taavet Hinrikus; Starship: Ahti Heinla, Janus Friis; Pipedrive und Bolt: Skype-Leute als frühe Business Angels |
+| Skype-Alumni gründeten neue Firmen (über 900 weltweit), Wise mitgegründet von einem Skype-Alumnus | am Original | Atomico (2024) S. 180: „Skype is a prime example, with more than 900 companies founded by its alumni around the world.“ Frühere Fassung (Wise, Starship, Pipedrive, Bolt) nur über Suchtreffer; Wise: Taavet Hinrikus; Starship: Ahti Heinla, Janus Friis; Pipedrive und Bolt: Skype-Leute als frühe Business Angels |
 | Estland unter 1,4 Mio. Einwohner | nur Suchtreffer | Statistikamt Estland: 1.360.745 am 01.01.2026 |
 | Estland mit den meisten Firmen ab 1 Mrd. $ Bewertung je Kopf in Europa, dreimal so viele wie Schweden | am Original, Wortlaut angepasst („$B+ companies“ statt „unicorns“) | Atomico (2024) S. 84: „Estonia has three times the number of $B+ companies per capita than Sweden, the next closest country.“ |
 | Versicherer und Einrichtungen der betrieblichen Altersversorgung legen rund 10,5 Bio. € an | am Original, Zahl geändert (vorher 12 Bio. € ohne Beleg) | EIOPA (2025) Annual Report 2024, S. 37: rund 8 Bio. € Versicherer, 2,5 Bio. € EbAV |
@@ -54,3 +54,12 @@ Stand 22.11.2026, nach der Überarbeitung auf Grundlage der Gutachten. Ausgangsp
 5. Subchapter V: Selbstauswahl der Schuldner benannt, Grammatik korrigiert.
 6. „Roughly fivefold“ gestrichen (die Zahl war ein Verhältnis von Forschungsanteilen, kein Maß für die Größe eines Sektors), ebenso der Absatz zur Wirkungskette und die meisten Absicherungen.
 7. Abgrenzung zur Kommission ergänzt. Letta (2024, „fifth freedom“) nicht aufgenommen, weil das Original nicht abrufbar war.
+
+## Zweite Überarbeitung nach /kkk (30.11.2026)
+
+1. Widerspruch zwischen Einwand und Reform 3 aufgelöst: Die Bedingung heißt jetzt „the process screens out unviable firms quickly“.
+2. Reform 2: EIOPA (Größe) und Atomico (Quote) klar getrennt, die unbelegte „similar rounding error“-Aussage gestrichen, Nahata als US-Beleg eingeordnet.
+3. Skype-Satz auf „found“ beschränkt (Atomico S. 180).
+4. Kommission 2025 und Richtlinie 2026 aus dem Einstieg hinter die Richtlinie 2019 verschoben.
+5. „The link … is direct“, „are what keep“ und „the last systematic comparison“ entschärft.
+6. VoC-Satz in den Vorspann der Reformen gezogen.
