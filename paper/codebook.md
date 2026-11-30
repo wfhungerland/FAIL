@@ -27,10 +27,16 @@ Every coded value needs: the provision (article/section), a verbatim quote in th
 3. **Verbote:** zwei Variablen. `disq_director` (Verbot, Geschäftsführer oder Organmitglied zu sein) und `disq_trade` (Verbot, ein Gewerbe auszuüben), je 1, wenn die Insolvenz allein ohne Verurteilung oder gerichtliche Feststellung von Fehlverhalten genügt. Länge in `disq_director_years` und `disq_trade_years`; „solange das Verfahren läuft“ als eigener Wert.
 4. **Ohne feste Frist:** gibt das Gesetz keine Jahreszahl vor (Befreiung erst mit Abschluss des Verfahrens), wird `nofix` kodiert. Für Rangvergleiche gilt die Skala 0 bis 3 Jahre, 4 bis 5 Jahre, 6 Jahre und mehr, `nofix` als höchste Stufe.
 5. **Automatisch:** `disc_auto` = 1, wenn der Schuldner am Ende keinen neuen Antrag stellen muss; eine förmliche Gerichtsentscheidung ändert daran nichts.
-6. **Sofortige Befreiung:** tritt die Befreiung mit Eröffnung oder Abschluss des Verfahrens ohne Wartezeit ein, gilt `disc_years_rule` = 0.
+6. **Befreiung ohne Wartezeit (geändert am 30.11.2026):**
+   - mit der Eröffnung des Verfahrens: `disc_years_rule` = 0 (etwa SK);
+   - mit dem Abschluss des Verfahrens, für dessen Dauer das Gesetz eine Höchstgrenze setzt: diese Höchstgrenze (etwa FR, vereinfachte Liquidation, 1 Jahr);
+   - mit dem Abschluss des Verfahrens ohne gesetzliche Höchstdauer: `nofix` (etwa BE, RO, ES bei Liquidation, IT vor der Reform).
 7. **Register:** nennt das Gesetz keine Löschfrist, wird `register_months` = `nolimit` kodiert, nicht `unknown`.
 8. **Unternehmer zuerst:** gibt es einen eigenen Weg für Unternehmer, zählt dieser; die allgemeine Regel steht in `note`.
 
 ## Umkodierung offen
 
 Die Werte aus dem ersten Durchgang (`data/legal_index.csv`) werden nach diesen Regeln umkodiert, sobald die Ergebnisse der Deep Research für die übrigen 13 Länder vorliegen. Betroffen sind vor allem: ES, AT, SK (Höchstdauer des Plans), AT und SK (Gewerbeverbot statt Geschäftsführerverbot), SE und FI (Organverbot nur während des Konkurses), DK (Unternehmerweg), IT (alte Rechtslage `nofix`), DK, EE, LV (`register_months` = `nolimit`), LV und FI (Stichtag nach Anwendung).
+
+9. **Eigener Stichtag für die Befreiung:** `disc_apply_date` ist das Datum, ab dem die geänderte Frist für neue Verfahren gilt. Es kann vom Umsetzungsgesetz abweichen (etwa NL 1.7.2023 nach dem Gesetz vom 10.2.2023; CZ 1.10.2024 nach Zákon č. 252/2024 Sb.).
+10. **Status `deep_research`:** Werte aus den Recherchen in claude.ai (30.11.2026). Unterstufen nach der Angabe der Recherche: `dr_official` (amtliche Quelle), `dr_mirror` (wörtlicher Text auf einer Spiegelseite), `dr_secondary` (Kanzlei, Fachaufsatz). Zitate werden aus den hochgeladenen Berichten übernommen, nicht abgeschrieben.
