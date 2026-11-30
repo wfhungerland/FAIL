@@ -63,3 +63,11 @@ Stand 22.11.2026, nach der Überarbeitung auf Grundlage der Gutachten. Ausgangsp
 4. Kommission 2025 und Richtlinie 2026 aus dem Einstieg hinter die Richtlinie 2019 verschoben.
 5. „The link … is direct“, „are what keep“ und „the last systematic comparison“ entschärft.
 6. VoC-Satz in den Vorspann der Reformen gezogen.
+
+## Dritte Überarbeitung nach /kkk (30.11.2026)
+
+1. Nahata (2019) an beiden Stellen auf die Stichprobe eingegrenzt: US-Firmen, die später an die Börse gingen (S. 627).
+2. Subchapter V: Auswahl der Fälle benannt, ohne den Zeitvorteil als auswahlfrei auszugeben.
+3. Satz zur US-Lastigkeit der Belege ergänzt; „so little of its own“ ist eine Einschätzung aus der Suche, kein belegter Befund.
+4. Estland-Satz an das Ende von „The money is there“ verschoben.
+5. Neuer Titel „Let Europe fail better: A Single Market for second attempts“.
