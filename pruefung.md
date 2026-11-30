@@ -77,3 +77,14 @@ Stand 22.11.2026, nach der Überarbeitung auf Grundlage der Gutachten. Ausgangsp
 1. Reform 2: Bezugswort für „them“ geklärt, Nahata-Wiederholung gekürzt, „the gap“ durch „the low allocation“ ersetzt.
 2. Standfirst: „a few narrow reforms“ statt „a narrow reform“.
 3. Estland: „whose Skype alumni“, weil Atomico (S. 180) die Gründungen weltweit zählt.
+
+## Vorgaben der Ausschreibung (am Original, 30.11.2026)
+
+Quelle: CEPR, „Europe 2050: Geometries of Peace, Power, and Prosperity. Call for Submissions“ (PDF, vom Nutzer bereitgestellt).
+
+1. Länge „1,000-1,500 words (excluding references or footnotes)“: erfüllt, rund 1.150 Wörter.
+2. „Please send your column in Microsoft Word format … to europe2050@cepr.org, and include a short bio (2-3 sentences)“: erfüllt.
+3. „No regression tables or equations in the text“: erfüllt.
+4. „Cite others' work before citing your own“: erfüllt, keine eigenen Arbeiten zitiert.
+5. Teaser „follow the format used in existing VoxEU columns“: Teaser auf das VoxEU-Format umgestellt („This column argues …“).
+6. „Begin by clearly identifying the policy issue“: Standfirst und erster Absatz nennen das Thema; der Begriff steht im zweiten Absatz.
